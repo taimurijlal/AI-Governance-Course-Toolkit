@@ -1,0 +1,33 @@
+# Excel / Office temporary and lock files
+~$*.xlsx
+~$*.xlsm
+~$*.docx
+.~lock.*#
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Temporary exports, logs and local work directories
+*.log
+*.tmp
+tmp/
+temp/
+_work/
+work/
+release/
+*.zip
+
+# Instructor-only and internal materials (never publish)
+*Instructor*
+*Answer*Guide*
+*Alignment_Guide*
+*Change_Impact*
+*QA_Report*
+instructor/
+private/
