@@ -103,7 +103,7 @@ The evidence pack contains GlobalTech's policies, procedures, test reports, meet
 | 9 | AI Impact Assessments | 12 AI IMPACT ASSESSMENT |
 | 10 | Third-Party AI Vendor Risk | 13 VENDOR ASSESSMENT |
 | 11 | Unified AI Governance Controls | 14 CONTROL MATRIX · 15 EVIDENCE REGISTER · 17 FRAMEWORK CROSSWALK · 18 MGMT DASHBOARD |
-| 12 | Final GlobalTech Capstone | All worksheets · 19 CISO SUMMARY |
+| 12 | Final Capstone: AI Expansion Readiness | 19 CISO SUMMARY (plus your earlier work and 18 MGMT DASHBOARD) |
 
 Reference solutions for Modules 1–11 are in the Completed workbook. The Module 12 capstone has no published solution. Module 8 is intentionally not taught. ISO/IEC 27090 (worksheet 11) is an **optional advanced exercise**. Modules 1–2 use the HOME, RACI and profile worksheets. Full details are in the [Course Lab Guide](docs/COURSE_LAB_GUIDE.md) and the [Module Resource Map](course-resources/MODULE_RESOURCE_MAP.md).
 

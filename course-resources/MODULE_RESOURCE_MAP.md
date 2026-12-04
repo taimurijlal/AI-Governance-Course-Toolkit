@@ -15,7 +15,7 @@ Which worksheets and evidence documents you need for each practical module. Evid
 | 9 | AI Impact Assessment | 12 AI IMPACT ASSESSMENT (matrix + register) | EV-003, EV-005, EV-006, EV-010, EV-017, EV-020 |
 | 10 | Third-Party AI Governance | 13 VENDOR ASSESSMENT (Parts A, B, C) | EV-004, EV-009, EV-021, EV-022, EV-023, EV-024 |
 | 11 | Unified AI Governance Controls | 14 CONTROL MATRIX · 15 EVIDENCE REGISTER · 17 FRAMEWORK CROSSWALK · 18 MGMT DASHBOARD | EV-001 to EV-024 |
-| 12 | Final GlobalTech Capstone | All worksheets · 19 CISO SUMMARY | EV-025 to EV-032 (M12_Capstone folder) plus earlier evidence |
+| 12 | Final Capstone: AI Expansion Readiness | 19 CISO SUMMARY (plus your earlier work and 18 MGMT DASHBOARD) | EV-025, EV-029, EV-030, EV-031, EV-032 (M12_Capstone folder); EV-026–EV-028 optional |
 
 ## Evidence by module
 
@@ -130,7 +130,7 @@ Which worksheets and evidence documents you need for each practical module. Evid
 | EV-029 | Change Request CR-2027-014 — IT Support Agent: Production Go-Live and Extended Capabilities | GT-AI-004 | [EV-029_IT_Agent_Change_Request_CR-2027-014.pdf](../toolkit/GlobalTech_Evidence_Pack/M12_Capstone/EV-029_IT_Agent_Change_Request_CR-2027-014.pdf) |
 | EV-031 | Remediation Action Status Update | All | [EV-031_Remediation_Action_Status_Update_Feb-2027.pdf](../toolkit/GlobalTech_Evidence_Pack/M12_Capstone/EV-031_Remediation_Action_Status_Update_Feb-2027.pdf) |
 
-### Module 12 — Final GlobalTech Capstone
+### Module 12 — Final Capstone: AI Expansion Readiness
 
 | ID | Document | AI system | File |
 |---|---|---|---|

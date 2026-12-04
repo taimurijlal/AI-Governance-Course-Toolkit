@@ -29,6 +29,12 @@ First public release of the student toolkit, aligned with the final course curri
   - prioritised recommendations with owners and dates;
   - decisions required.
 
+### Updated December 2026
+- **New Module 12 capstone:** an executive AI governance readiness assessment for GlobalTech's 2027 AI expansion. It uses five core capstone documents (EV-025, EV-029, EV-030, EV-031, EV-032), with the other three optional. The estimated time is now 2–3 hours, down from 4–6.
+- **19 CISO SUMMARY:** new *AI Expansion Readiness* section (verdict and six-area scorecard) and a *When* column for priority recommendations (Fix before expanding / Fix during 2027 / Monitor).
+- **Student workbook:** the NIST AI RMF demo and core rows, and the EU AI Act "Independent" obligation rows, are now blank so students make those judgements themselves.
+- **Fix:** Excel no longer shows a repair message when opening the workbooks.
+
 ### Licence
 - Released under **Creative Commons Attribution 4.0 (CC BY 4.0)**, with a learning-resource disclaimer (see `LICENSE.md`).
 

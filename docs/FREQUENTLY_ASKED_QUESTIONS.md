@@ -16,7 +16,7 @@ Check four things:
 You can also open any document directly from the `GlobalTech_Evidence_Pack` folder. If it still fails, [open an issue](https://github.com/taimurijlal/AI-Governance-Course-Toolkit/issues).
 
 ### Where are the capstone documents?
-In `GlobalTech_Evidence_Pack/M12_Capstone/`. Open them only when you start Module 12. They are not pre-linked: registering them in the Evidence Register is part of the capstone.
+In `GlobalTech_Evidence_Pack/M12_Capstone/`. Open them only when you start Module 12. Start with the CISO brief (`00_CISO_Capstone_Brief.pdf`): it tells you which five documents to read. The other three are optional extra reading.
 
 ### Should I change the "Status as-at date" on HOME?
 Not until Module 12. Keep it at **03-Nov-2026** for Modules 1–11 so that overdue flags match the lessons. The capstone asks you to change it to 15-Feb-2027.

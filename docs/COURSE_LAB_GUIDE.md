@@ -35,7 +35,7 @@ Module-by-module practical assignments for **The AI Governance & Risk Practition
 | 9 | [AI Impact Assessment](#module-9) | Independent | 12 AI IMPACT ASSESSMENT (matrix + register) | 90 min |
 | 10 | [Third-Party AI Governance](#module-10) | Independent | 13 VENDOR ASSESSMENT (Parts A, B, C) | 75 min |
 | 11 | [Unified AI Governance Controls](#module-11) | Integrative | 14 CONTROL MATRIX · 15 EVIDENCE REGISTER · 17 FRAMEWORK CROSSWALK · 18 MGMT DASHBOARD | 120 min |
-| 12 | [Final GlobalTech Capstone](#module-12) | Capstone — independent | All worksheets · 19 CISO SUMMARY | 4–6 hours |
+| 12 | [Final Capstone: AI Expansion Readiness](#module-12) | Capstone — independent | 19 CISO SUMMARY (plus your earlier work and 18 MGMT DASHBOARD) | 2–3 hours |
 
 <a id="module-1"></a>
 ## Module 1 — Introduction to AI Governance
@@ -332,28 +332,30 @@ Module-by-module practical assignments for **The AI Governance & Risk Practition
 **Comparing your work.** After finishing every row tagged for this module, open GlobalTech_AI_Governance_Toolkit_Completed_v2.xlsx and compare the SAME rows. Compare reasoning in 'Assessment Rationale', not just ratings — different ratings can be acceptable if your evidence supports them.
 
 <a id="module-12"></a>
-## Module 12 — Final GlobalTech Capstone
+## Module 12 — Final Capstone: AI Expansion Readiness
 
-**Level:** Capstone — independent · **Estimated time:** 4–6 hours
+**Level:** Capstone — independent · **Estimated time:** 2–3 hours
 
-**Learning objective.** Perform an integrated reassessment after GlobalTech changes and present findings and decisions to the CISO.
+**Learning objective.** Give the CISO an independent, evidence-based view of whether GlobalTech's AI governance is ready for its 2027 AI expansion, and what to fix first.
 
-**Worksheet(s):** All worksheets · 19 CISO SUMMARY  
-**AI system(s):** All four  
-**Evidence:** EV-025 to EV-032 (M12_Capstone folder) plus earlier evidence
+**Worksheet(s):** 19 CISO SUMMARY (plus your earlier work and 18 MGMT DASHBOARD)  
+**AI system(s):** Programme (all four systems)  
+**Evidence:** EV-025, EV-029, EV-030, EV-031, EV-032 (M12_Capstone folder); EV-026–EV-028 optional
 
-**Instructor demonstration.** None — read the CISO capstone brief (M12_Capstone/00_CISO_Capstone_Brief.pdf).
+**Instructor demonstration.** None — read the CISO brief (M12_Capstone/00_CISO_Capstone_Brief.pdf). The video shows where each part of the answer goes on sheet 19.
 
-**Your exercise.** Set HOME 'Status as-at date' to 15-Feb-2027. Register EV-025–EV-032 in 15 EVIDENCE REGISTER. Decide which earlier conclusions the new evidence changes; update risks, impact assessments, NIST/ISO/EU rows, the SoA, supplier decision, control effectiveness and actions (close and verify only where evidence supports it). Complete 19 CISO SUMMARY with conclusion, framework findings, evidence gaps, 3–5 recommendations with owners and dates, and decisions required.
+**Your exercise.** (1) Set HOME 'Status as-at date' to 15-Feb-2027. (2) Review your Modules 3–11 work and the dashboard on 18. (3) Read EV-030, EV-032, EV-029, EV-025 and EV-031. (4) On 19 CISO SUMMARY, rate the six areas of the Readiness Scorecard (Ready / Partly ready / Not ready) with evidence and the main gap. (5) Choose a Readiness Verdict. (6) List five priorities, each marked Fix before expanding / Fix during 2027 / Monitor, with an owner and target date. (7) Complete scope and basis, overall conclusion, top three findings and decisions required, then export sheet 19 to PDF. You do not need to update the registers.
 
-**Expected completed fields / rows.** All updated records; 19 CISO SUMMARY complete.
+**Expected completed fields / rows.** 19: Readiness Verdict, six scorecard rows, five priorities with timing, owner and date, overall conclusion, top three findings, decisions required.
 
-**Deliverable.** Management-ready CISO assessment summary (export to PDF).
+**Deliverable.** Executive AI governance readiness assessment for the CISO (sheet 19 exported to PDF, about two pages).
 
 **Checklist**
 
-- [ ] Each changed conclusion cites new evidence
-- [ ] Actions closed only with verification
-- [ ] Decisions for management are explicit
+- [ ] Every readiness rating cites evidence
+- [ ] Improvements are recognised, not just gaps
+- [ ] Owner-reported 'Closed' actions are not taken at face value
+- [ ] Each priority has a timing, an owner and a date
+- [ ] The decisions for the Executive Committee are explicit
 
 **Comparing your work.** Do not use the Completed workbook for Module 12 — it reflects the November 2026 baseline. There is no published capstone solution; it is assessed against the course rubric.
