@@ -142,7 +142,7 @@ Found a broken evidence link, a workbook issue or an unclear exercise instructio
 - the row or evidence ID;
 - what you expected and what happened.
 
-Each update is published as a new release with its own version number, and older releases remain available. Changes are listed in [CHANGELOG.md](CHANGELOG.md).
+Changes are listed in [CHANGELOG.md](CHANGELOG.md). Corrections and course updates are added to the current release's download; a major new version would be published as a new release, and older releases would stay available.
 
 ## 11. About the Author
 
